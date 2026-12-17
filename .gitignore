@@ -1,0 +1,30 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Rendered outputs & working directories
+renders/
+out/
+work/
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.blend1
+
+# Archives (optional if you only want source tracked)
+*.zip
